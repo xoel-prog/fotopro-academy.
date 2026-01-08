@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FotoPro Academy | Cursos de Fotografía</title>
+  <meta name="description" content="Cursos de fotografía online y presenciales. Aprende fotografía básica, retrato, paisaje y edición con profesionales." />
+  <meta name="keywords" content="cursos de fotografía, fotografía básica, curso de retrato, fotografía profesional, aprender fotografía" />
+  <meta property="og:title" content="FotoPro Academy | Cursos de Fotografía" />
+  <meta property="og:description" content="Aprende fotografía desde cero y lleva tu talento al siguiente nivel." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    nav {
+      background: #111;
+      padding: 10px 20px;
+      position: sticky;
+      top: 0;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+    }
+    nav li {
+      margin: 0 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    .cta {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .cta a {
+      background: #f04e23;
+      color: white;
+      padding: 15px 30px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 1.1rem;
+    }
+    footer {
+      background: #222;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea, button {
+      margin-bottom: 15px;
+      padding: 10px;
+      font-size: 1rem;
+    }
+    button {
+      background: #f04e23;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FotoPro Academy</h1>
+    <p>Aprende fotografía desde cero y lleva tu talento al siguiente nivel</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En <strong>FotoPro Academy</strong> somos una empresa dedicada a la formación en fotografía
+      digital y creativa. Contamos con fotógrafos profesionales con años de experiencia en
+      moda, naturaleza, retrato y fotografía comercial.
+    </p>
+  </section>
+
+  <section id="cursos">
+    <h2>Nuestros Cursos</h2>
+    <div class="courses">
+      <div class="card">
+        <h3>Fotografía Básica</h3>
+        <p>Aprende los fundamentos de la cámara, exposición, enfoque y composición.</p>
+      </div>
+      <div class="card">
+        <h3>Fotografía de Retrato</h3>
+        <p>Iluminación, poses y dirección de modelos para retratos profesionales.</p>
+      </div>
+      <div class="card">
+        <h3>Fotografía de Paisaje</h3>
+        <p>Técnicas avanzadas para capturar la naturaleza y paisajes espectaculares.</p>
+      </div>
+      <div class="card">
+        <h3>Edición y Retoque</h3>
+        <p>Domina Lightroom y Photoshop para mejorar tus fotografías.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>¿Listo para empezar?</h2>
+    <p>Inscríbete hoy y comienza tu camino como fotógrafo profesional.</p>
+    <a href="#contacto">Solicitar Información</a>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form>
+      <input type="text" placeholder="Nombre" required />
+      <input type="email" placeholder="Email" required />
+      <textarea rows="4" placeholder="Mensaje"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 FotoPro Academy · Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
